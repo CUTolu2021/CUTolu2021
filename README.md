@@ -1,5 +1,5 @@
 # 👋 Hey, I’m Tolu!
-Backend Software Engineer | Systems Builder & Data Miner
+Backend Software Engineer | Systems Builder 
 
 ## About Me
 Computer Science Graduate with a passion for building scalable and efficient applications.
